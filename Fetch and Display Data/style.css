@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #8cf28b, #58c4f6);
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #054ed7;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+#user-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.user-card {
+  background: rgb(240, 235, 235);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  border: 2px solid transparent;
+  transition: all 0.3s ease-in-out;
+ 
+}
+
+.user-card h3 {
+  margin: 0;
+  color: #0077cc;
+}
+
+.user-card p {
+  margin: 5px 0;
+  color: #151415;
+  font-size: 14px;
+}
+
+/* Hover effect */
+.user-card:hover {
+  transform: scale(1.05);
+  border: 2px solid #0077cc;
+  background: #e2fcf9;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+#reload-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+#reload-btn:hover {
+  background: #005fa3;
+  transform: scale(1.08);
+}
+
+#error-message {
+  text-align: center;
+  color: red;
+  margin-top: 20px;
+  font-weight: bold;
+}
